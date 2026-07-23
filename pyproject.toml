@@ -1,0 +1,10 @@
+[project]
+name = "zynq-hls4ml"
+version = "0.1.0"
+description = "Fixed-weight XOR network for the original Digilent Zybo"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "hls4ml==1.3.1",
+    "keras>=3,<4",
+    "tensorflow-cpu",
+]

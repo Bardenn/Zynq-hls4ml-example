@@ -1,0 +1,14 @@
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Hog build outputs
+/Projects/
+/bin/
+
+# Vivado session files
+.Xil/
+vivado*.jou
+vivado*.log
+vivado*.str
