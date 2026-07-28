@@ -1,0 +1,2 @@
+src/xor_gpio_bridge.v
+Projects/xor_hls/xor_nn_prj/solution1/syn/verilog/*.v
