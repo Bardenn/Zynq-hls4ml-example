@@ -7,11 +7,14 @@ workspace = repo / "Projects/vitis_uart"
 
 client = vitis.create_client()
 client.set_workspace(path=str(workspace))
-platform = client.create_platform_component(
-    name="zybo_uart_platform",
-    hw_design=str(xsa),
-    cpu="ps7_cortexa9_0",
-    os="standalone",
-    domain_name="standalone_a9",
-)
+if (workspace / "zybo_uart_platform/vitis-comp.json").is_file():
+    platform = client.get_component(name="zybo_uart_platform")
+else:
+    platform = client.create_platform_component(
+        name="zybo_uart_platform",
+        hw_design=str(xsa),
+        cpu="ps7_cortexa9_0",
+        os="standalone",
+        domain_name="standalone_a9",
+    )
 platform.build()

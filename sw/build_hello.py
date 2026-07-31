@@ -7,10 +7,13 @@ platform = workspace / "zybo_uart_platform/export/zybo_uart_platform/zybo_uart_p
 
 client = vitis.create_client()
 client.set_workspace(path=str(workspace))
-app = client.create_app_component(
-    name="uart_hello",
-    platform=str(platform),
-    domain="standalone_a9",
-    template="hello_world",
-)
+if (workspace / "uart_hello/vitis-comp.json").is_file():
+    app = client.get_component(name="uart_hello")
+else:
+    app = client.create_app_component(
+        name="uart_hello",
+        platform=str(platform),
+        domain="standalone_a9",
+        template="hello_world",
+    )
 app.build()
