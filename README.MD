@@ -9,10 +9,10 @@ The second is an extension of the project to support the PS of targeted zybo-700
 The project uses HDL on Git (Hog) for packaging and building, `uv` for its wonderful python management and the python clients for vitis and vivado.
 
 ## Basic pipeline
-```
-wip
-```
 
+```
+Keras XOR model -> hls4ml generates fixed-point C++ -> Vitis HLS synthesises Verilog RTL -> Hog runs Vivado to build the bitstream -> Zybo runs XOR via switches and an LED or via ARM and USB-UART.
+```
 
 ## Repo Layout
 ```
