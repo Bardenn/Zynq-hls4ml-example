@@ -8,6 +8,13 @@ The second is an extension of the project to support the PS of targeted zybo-700
 
 The project uses HDL on Git (Hog) for packaging and building, `uv` for its wonderful python management and the python clients for vitis and vivado.
 
+## Basic pipeline
+```
+wip
+```
+
+
+## Repo Layout
 ```
 ml/                 Keras XOR model and hls4ml conversion/synthesis python scripts.
 src/                Verilog for the two ways to use the same NN module, PL only switches and LEDs, and through the PS using AXI.
